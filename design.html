@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Design Thinking - Balanced Bite Pyramid</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body{font-family:'Poppins',sans-serif;margin:0;background:#fdf7f8;color:#333;}
+header{display:flex;align-items:center;justify-content:space-between;padding:15px 40px;background:#f06b8a;color:white;box-shadow:0 3px 10px rgba(0,0,0,0.2);}
+.logo-area{display:flex;align-items:center;gap:15px;}
+.logo-area img{width:70px;}
+.title-group h1{margin:0;font-size:22px;}
+.title-group p{margin:0;font-size:13px;opacity:0.9;}
+nav{display:flex;gap:25px;}
+nav a{color:white;text-decoration:none;font-weight:600;font-size:14px;}
+nav a:hover{text-decoration:underline;}
+.main-layout{display:flex;gap:40px;padding:50px 10%;flex-wrap:wrap;}
+.main-content{flex:3;}
+.sidebar{flex:1;background:#ffe5ec;padding:20px;border-radius:10px;height:fit-content;}
+.sidebar h3{color:#b63b57;margin-top:0;}
+.sidebar ul{padding-left:18px;line-height:1.8;}
+.sidebar li{font-weight:400;}
+.accordion{background:#f06b8a;color:white;cursor:pointer;padding:15px 20px;width:100%;border:none;text-align:left;font-size:18px;font-weight:600;border-radius:8px;margin-top:10px;}
+.accordion:hover{background:#d94c70;}
+.panel{padding:15px 20px;max-height:0;overflow:hidden;background:#ffe5ec;border-radius:0 0 10px 10px;transition:max-height 0.4s ease;margin-bottom:10px;}
+@media(max-width:900px){.main-layout{flex-direction:column;}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo-area">
+<img src="https://i.imgur.com/YfocAtA.jpeg" alt="Logo">
+<div class="title-group">
+<h1>The Balanced Bite Pyramid</h1>
+<p>NutriPyramid Innovators</p>
+</div>
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="introduction.html">Introduction</a>
+<a href="prototype.html">Prototype</a>
+<a href="design.html">Conclusion</a>
+</nav>
+</header>
+
+<div class="main-layout">
+<div class="main-content">
+
+<h2>Brainstorming Techniques Used</h2>
+<ul>
+<li><b>Mind Mapping</b>This technique heloed our group connect ideas related to unhealthy diets and possible solutions.</li>
+<li><b>Listing</b> We listed many possible solutions before selecting the most practical idea.</li>
+<li><b>Group Discussion</b> Each member shared thoughts and suggestions to improve the concept of the prototype.</li>
+<li><b>5W1H Method</b> By asking Who, What, Where, When, and How, we analyzed the problem more deeoly and developed a stronger solution.</li>
+</ul>
+
+<h2>Design Thinking Process</h2>
+
+<button class="accordion">A. Empathize</button>
+<div class="panel"><p>Some people manage their emotions by “binge-eating”, it seems like it’s a one-time thing, but once a person starts to keep doing that in order to cope with their emotions, or what they’re going through; it often becomes a cycle, it’s hard to break through, and also becomes harder to manage. Some, however, does not practice eating vegetables or healthy meals— only focusing on sugary foods, which can cause digestive issues and can result to high blood sugar levels. All of us have different eating habits, some may be inconsistent or consistent— gaining weight or losing weight unexpectedly, or can possibly lead to developing an eating disorder.</p></div>
+
+<button class="accordion">B. Define</button>
+<div class="panel">
+<ul>
+<li><b>Human-centered:</b> Developing eating habits with no force but a sense of control, balance and self-responsibility to follow a certain dietary pattern.
+
+</li>
+<li><b>Specific:</b> Unhealthy eating patterns affects our overall lifestyle, as our health majority depends on our diet choices. Unhealthy diet affects our health negatively, particularly affecting us in terms of unexpected weight gain or loss, illnesses from inconsistent and unhealthy diet choices.</li>
+</ul>
+</div>
+
+<button class="accordion">C. Ideate</button>
+<div class="panel">
+<ul>
+<li><b>Cognitive defusion:</b> Training the mind to view crave foods in a negative light to avoid creating an unhealthy cycle.</li>
+<li><b>Mindful eating:</b> Paying attention to food intake and flavors before consumption.</li>
+<li><b>Out of sight temptation:</b> Removing, avoiding or listening high calorie temptations and replacing them with a easily accessible and healthier alternatives.</li>
+<li><b>Healthy swaps:</b> Replacing high-fatty or high-sugary options with healthier options.</li>
+</ul>
+</div>
+
+<button class="accordion">D. Prototype</button>
+<div class="panel">
+<p>We created the <b>Balanced Bite Pyramid</b>, a visual guide that helps students make healthier food choices every day.</p>
+<img src="https://i.imgur.com/tKaAvLy.jpeg" style="width:280px;display:block;margin:15px auto;border-radius:10px;">
+</div>
+
+<h2>Conclusion</h2>
+<p> Unhealthy diets can greatly affect students and people's health, energy levels, and academic performance. Through the Balance Bite Pyramid, students and people are given a simple and easy-to-understand guide for maintaining a balanced diet. Through brainstorming, design thinking, and collaboration, we developed a prototype that raises awareness about unhealthy diets. By encouraging healthier food choices and proper nutrition, This prototype aims to help students build better eating habits and improve their overall well-being.</p>
+
+</div>
+
+<div class="sidebar">
+<h3>Key Issues / Consequences</h3>
+<ul>
+<li>Malnutrition or obesity</li>
+<li>Mental health issues</li>
+<li>Physical health problems</li>
+<li>Eating disorders</li>
+<li>Cognitive decline</li>
+<li>Nutrient deficiencies</li>
+<li>Type 2 Diabetes</li>
+<li>Cardiovascular disease</li>
+</ul>
+
+<h3>Did You Know?</h3>
+<ul>
+<li>Water makes up about 60% of the human body.</li>
+<li>Eating fruits and vegetables helps strengthen your immune system.</li>
+<li>Breakfast helps improve concentration in school.</li>
+</ul>
+</div>
+</div>
+
+<script>
+var acc=document.getElementsByClassName("accordion");
+for(var i=0;i<acc.length;i++){
+acc[i].addEventListener("click",function(){
+this.classList.toggle("active");
+var panel=this.nextElementSibling;
+if(panel.style.maxHeight){panel.style.maxHeight=null;}
+else{panel.style.maxHeight=panel.scrollHeight+"px";}
+});
+}
+</script>
+
+<div style="text-align:center; margin:40px 0;">
+<a href="index.html" style="
+background:#f06b8a;
+color:white;
+padding:12px 28px;
+border-radius:25px;
+text-decoration:none;
+font-weight:600;
+">
+Back to Home
+</a>
+</div>
+
+<!-- FOOTER -->
+<footer style="background:#f06b8a;color:white;padding:20px 10%;text-align:center;margin-top:40px;">
+  <p style="margin:5px 0;">&copy; 2026 NutriPyramid Innovators</p>
+  <p style="margin:5px 0;">Designed to promote healthy eating habits</p>
+  <p style="margin:5px 0;">
+    <a href="index.html" style="color:white;text-decoration:underline;margin:0 5px;">Home</a> |
+    <a href="prototype.html" style="color:white;text-decoration:underline;margin:0 5px;">Prototype</a> |
+    <a href="design.html" style="color:white;text-decoration:underline;margin:0 5px;">Design Thinking</a>
+  </p>
+</footer>
+
+
+</body>
+</html>

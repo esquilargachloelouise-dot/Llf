@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Prototype - Balanced Bite Pyramid</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:#fdf7f8;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:15px 40px;
+background:#f06b8a;
+color:white;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+.logo-area{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo-area img{
+width:70px;
+}
+
+.title-group h1{
+margin:0;
+font-size:22px;
+}
+
+.title-group p{
+margin:0;
+font-size:13px;
+opacity:0.9;
+}
+
+nav{
+display:flex;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:600;
+font-size:14px;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+/* LAYOUT */
+
+.main-layout{
+display:flex;
+gap:40px;
+padding:50px 10%;
+flex-wrap:wrap;
+}
+
+.main-content{
+flex:3;
+}
+
+.sidebar{
+flex:1;
+background:#ffe5ec;
+padding:20px;
+border-radius:10px;
+height:fit-content;
+}
+
+.sidebar h3{
+color:#b63b57;
+margin-top:0;
+}
+
+.sidebar ul{
+padding-left:18px;
+line-height:1.8;
+}
+
+/* ACCORDION */
+
+.accordion{
+background:#f06b8a;
+color:white;
+cursor:pointer;
+padding:15px 20px;
+width:100%;
+border:none;
+text-align:left;
+font-size:18px;
+font-weight:600;
+border-radius:8px;
+margin-top:10px;
+transition:background 0.3s;
+}
+
+.accordion:hover{
+background:#d94c70;
+}
+
+.panel{
+padding:15px 20px;
+max-height:0;
+overflow:hidden;
+background:#ffe5ec;
+border-radius:0 0 10px 10px;
+transition:max-height 0.4s ease;
+margin-bottom:10px;
+}
+
+/* CARDS */
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+flex:1 1 200px;
+background:#ffe5ec;
+padding:20px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* PYRAMID */
+
+.pyramid{
+display:flex;
+flex-direction:column;
+align-items:center;
+margin-top:25px;
+}
+
+.pyramid-level{
+width:80%;
+margin:10px 0;
+padding:25px;
+border-radius:12px;
+color:white;
+text-align:center;
+font-weight:600;
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+position:relative;
+cursor:pointer;
+transition:transform 0.3s,box-shadow 0.3s;
+}
+
+.pyramid-level:hover{
+transform:scale(1.05);
+}
+
+/* Pink Levels */
+
+.level-top{
+background:linear-gradient(135deg,#f484a1,#f06b8a);
+}
+
+.level-mid{
+background:linear-gradient(135deg,#f7a1b2,#f484a1);
+}
+
+.level-low{
+background:linear-gradient(135deg,#fbc0c8,#f7a1b2);
+}
+
+.level-base{
+background:linear-gradient(135deg,#ffd6dc,#fbc0c8);
+}
+
+/* SMALL PYRAMID IMAGES */
+
+.pyramid-level img{
+width:90px;
+margin-top:10px;
+border-radius:8px;
+display:block;
+margin-left:auto;
+margin-right:auto;
+}
+
+/* TOOLTIP */
+
+.pyramid-level span{
+visibility:hidden;
+width:220px;
+background-color:rgba(0,0,0,0.85);
+color:#fff;
+text-align:left;
+padding:10px;
+border-radius:6px;
+position:absolute;
+z-index:1;
+left:105%;
+top:50%;
+transform:translateY(-50%);
+opacity:0;
+transition:opacity 0.3s;
+}
+
+.pyramid-level:hover span{
+visibility:visible;
+opacity:1;
+}
+
+/* EXTRA INFO */
+
+.extra-info{
+display:none;
+margin-top:10px;
+font-weight:400;
+font-size:0.95rem;
+}
+
+.pyramid-level.active .extra-info{
+display:block;
+}
+
+@media(max-width:900px){
+
+.main-layout{
+flex-direction:column;
+}
+
+.cards{
+flex-direction:column;
+}
+
+.pyramid-level span{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo-area">
+<img src="https://i.imgur.com/YfocAtA.jpeg">
+<div class="title-group">
+<h1>The Balanced Bite Pyramid</h1>
+<p>NutriPyramid Innovators</p>
+</div>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="introduction.html">Introduction</a>
+<a href="prototype.html">Prototype</a>
+<a href="design.html">Conclusion</a>
+</nav>
+
+</header>
+
+<div class="main-layout">
+
+<div class="main-content">
+
+<h2>How the Prototype Helps</h2>
+
+<button class="accordion">Guides Healthy Choices</button>
+<div class="panel">
+<p>The Balanced Bite Pyramid helps students understand which foods should be eaten more often and which foods should be limited.</p>
+</div>
+
+<button class="accordion">Improves Awareness</button>
+<div class="panel">
+<p>The pyramid teaches students about balanced nutrition and different food groups.</p>
+</div>
+
+<button class="accordion">Encourages Healthy Habits</button>
+<div class="panel">
+<p>Seeing the pyramid regularly encourages students to make better food choices.</p>
+</div>
+
+<h2 style="margin-top:50px;">How People Can Use the Pyramid</h2>
+
+<div class="use-cards">
+
+  <div class="use-card">
+    <h3>Plan Meals</h3>
+    <p>Use the pyramid to include the right balance of food groups in your daily meals.</p>
+  </div>
+
+  <div class="use-card">
+    <h3>Choose Healthy Foods</h3>
+    <p>Look at the pyramid to decide which foods to eat more often and which to limit.</p>
+  </div>
+
+  <div class="use-card">
+    <h3>Track Eating Habits</h3>
+    <p>Compare what you eat every day with the pyramid to stay healthy.</p>
+  </div>
+
+  <div class="use-card">
+    <h3>Share with Others</h3>
+    <p>Encourage friends and family to follow the pyramid for better health.</p>
+  </div>
+
+</div>
+
+<h2>Balanced Bite Pyramid Levels</h2>
+
+<div class="pyramid">
+
+<div class="pyramid-level level-top">
+<i class="fas fa-cookie-bite"></i> Treats & Sweets
+<span>Candy, cake, cookies. Eat sparingly!</span>
+
+<div class="extra-info">
+<img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f">
+Treats should only be eaten occasionally.
+</div>
+
+</div>
+
+<div class="pyramid-level level-mid">
+<i class="fas fa-drumstick-bite"></i> Proteins & Grains
+<span>Chicken, fish, eggs, rice.</span>
+
+<div class="extra-info">
+<img src="https://i.imgur.com/R9CZ1Z5.jpeg">
+Important for energy and muscle growth.
+</div>
+
+</div>
+
+<div class="pyramid-level level-low">
+<i class="fas fa-apple-alt"></i> Fruits & Vegetables
+<span>Apples, carrots, spinach.</span>
+
+<div class="extra-info">
+<img src="https://i.imgur.com/5DzxR82.jpeg">
+Eat daily for vitamins and fiber.
+</div>
+
+</div>
+
+<div class="pyramid-level level-base">
+<i class="fas fa-water"></i> Water & Essentials
+<span>Water, milk, healthy fats.</span>
+
+<div class="extra-info">
+<img src="https://i.imgur.com/bUriDT3.jpeg">
+Stay hydrated every day.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="sidebar">
+
+<h3>Key Issues / Consequences</h3>
+
+<ul>
+<li>Malnutrition or obesity</li>
+<li>Mental health issues</li>
+<li>Physical health problems</li>
+<li>Eating disorders</li>
+<li>Nutrient deficiencies</li>
+<li>Type 2 Diabetes</li>
+<li>Cardiovascular disease</li>
+</ul>
+
+<h3>Did You Know?</h3>
+<ul>
+<li>Water makes up about 60% of the human body.</li>
+<li>Eating fruits and vegetables helps strengthen your immune system.</li>
+<li>Breakfast helps improve concentration in school.</li>
+</ul>
+
+</div>
+
+</div>
+
+<div style="text-align:center; margin:40px 0;">
+<a href="design.html" style="
+background:#f06b8a;
+color:white;
+padding:12px 28px;
+border-radius:25px;
+text-decoration:none;
+font-weight:600;
+">
+Next Page →
+</a>
+</div>
+
+<!-- FOOTER -->
+<footer style="background:#f06b8a;color:white;padding:20px 10%;text-align:center;margin-top:40px;">
+  <p style="margin:5px 0;">&copy; 2026 NutriPyramid Innovators</p>
+  <p style="margin:5px 0;">Designed to promote healthy eating habits</p>
+  <p style="margin:5px 0;">
+    <a href="index.html" style="color:white;text-decoration:underline;margin:0 5px;">Home</a> |
+    <a href="prototype.html" style="color:white;text-decoration:underline;margin:0 5px;">Prototype</a> |
+    <a href="design.html" style="color:white;text-decoration:underline;margin:0 5px;">Design Thinking</a>
+  </p>
+</footer>
+
+
+</body>
+</html>
+
+<script>
+
+var acc=document.getElementsByClassName("accordion");
+
+for(var i=0;i<acc.length;i++){
+
+acc[i].addEventListener("click",function(){
+
+this.classList.toggle("active");
+
+var panel=this.nextElementSibling;
+
+if(panel.style.maxHeight){
+panel.style.maxHeight=null;
+}else{
+panel.style.maxHeight=panel.scrollHeight+"px";
+}
+
+});
+
+}
+
+const levels=document.querySelectorAll('.pyramid-level');
+
+levels.forEach(level=>{
+level.addEventListener('click',()=>{
+level.classList.toggle('active');
+});
+});
+
+</script>
+
+</body>
+</html>

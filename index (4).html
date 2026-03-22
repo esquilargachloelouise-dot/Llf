@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Balanced Bite Pyramid</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:#fdf7f8;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:15px 40px;
+background:#f06b8a;
+color:white;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+.logo-area{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo-area img{
+width:70px;
+}
+
+.title-group h1{
+margin:0;
+font-size:22px;
+}
+
+.title-group p{
+margin:0;
+font-size:13px;
+opacity:0.9;
+}
+
+nav{
+display:flex;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:600;
+font-size:14px;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+/* HERO SECTION */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:80px;
+padding:90px 10%;
+background:linear-gradient(135deg,#f06b8a,#ff9fb4);
+color:white;
+flex-wrap:wrap;
+border-radius:0 0 40px 40px;
+}
+
+.hero img{
+width:420px;
+border-radius:18px;
+box-shadow:0 12px 30px rgba(0,0,0,0.25);
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero-text h3{
+font-weight:400;
+margin-bottom:20px;
+}
+
+.hero-text p{
+line-height:1.7;
+margin-bottom:30px;
+}
+
+.enter-btn{
+background:white;
+color:#f06b8a;
+padding:14px 32px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.enter-btn:hover{
+background:#ffe5ec;
+}
+
+/* FEATURE CARDS */
+
+.cards{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+padding:60px 10%;
+}
+
+.card{
+background:#ffe5ec;
+width:250px;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+color:#f06b8a;
+margin-bottom:12px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px 10%;
+background:#f06b8a;
+color:white;
+}
+
+footer a{
+color:white;
+text-decoration:underline;
+margin:0 5px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+gap:40px;
+}
+
+.hero img{
+width:320px;
+}
+
+.cards{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo-area">
+<img src="https://i.imgur.com/YfocAtA.jpeg" alt="Logo">
+
+<div class="title-group">
+<h1>The Balanced Bite Pyramid</h1>
+<p>NutriPyramid Innovators</p>
+</div>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="introduction.html">Introduction</a>
+<a href="prototype.html">Prototype</a>
+<a href="design.html">Conclusion</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<img src="https://i.imgur.com/YfocAtA.jpeg" alt="Balanced Bite Pyramid">
+
+<div class="hero-text">
+
+<h1>Welcome to the Balanced Bite Pyramid</h1>
+
+<h3>Your Guide to Healthy Eating</h3>
+
+<p>
+Discover how the Balanced Bite Pyramid helps students and families
+make healthier food choices. Learn the importance of balanced nutrition
+and develop lifelong healthy eating habits.
+</p>
+
+<a href="introduction.html" class="enter-btn">Explore Website</a>
+
+</div>
+
+</section>
+
+
+<section class="cards">
+
+<div class="card">
+<h3>Healthy Eating</h3>
+<p>Learn which foods to eat more often and how to balance meals for long-term health.</p>
+</div>
+
+<div class="card">
+<h3>Nutrition Guide</h3>
+<p>Understand food groups and the nutrients needed for a strong body and mind.</p>
+</div>
+
+<div class="card">
+<h3>Student Project</h3>
+<p>Created by NutriPyramid Innovators to educate and promote healthy habits.</p>
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 NutriPyramid Innovators</p>
+
+<p>Designed to promote healthy eating habits</p>
+
+<p>
+<a href="index.html">Home</a> |
+<a href="prototype.html">Prototype</a> |
+<a href="design.html">Design Thinking</a>
+</p>
+
+</footer>
+
+</body>
+</html>

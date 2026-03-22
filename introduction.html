@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Balanced Bite Pyramid</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body{font-family:'Poppins',sans-serif;margin:0;background:#fdf7f8;color:#333;}
+header{display:flex;align-items:center;justify-content:space-between;padding:15px 40px;background:#f06b8a;color:white;box-shadow:0 3px 10px rgba(0,0,0,0.2);}
+.logo-area{display:flex;align-items:center;gap:15px;}
+.logo-area img{width:70px;}
+.title-group h1{margin:0;font-size:22px;}
+.title-group p{margin:0;font-size:13px;opacity:0.9;}
+nav{display:flex;gap:25px;}
+nav a{color:white;text-decoration:none;font-weight:600;font-size:14px;}
+nav a:hover{text-decoration:underline;}
+.hero{display:flex;align-items:center;justify-content:center;gap:60px;padding:70px 10%;background:#fde7ec;flex-wrap:wrap;}
+.hero img{width:350px;border-radius:10px;transform:rotate(-6deg);box-shadow:0 8px 20px rgba(0,0,0,0.2);}
+.hero-text{max-width:520px;}
+.hero-text h2{font-size:36px;color:#b63b57;margin-bottom:15px;}
+.hero-text p{line-height:1.7;}
+.main-layout{display:flex;gap:40px;padding:50px 10%;flex-wrap:wrap;}
+.main-content{flex:3;}
+.content-box{background:#ffe5ec;padding:25px;border-radius:12px;margin-bottom:25px;box-shadow:0 4px 10px rgba(0,0,0,0.08);}
+.sidebar{flex:1;background:#ffe5ec;padding:20px;border-radius:10px;height:fit-content;}
+.sidebar h3{color:#b63b57;margin-top:0;}
+.sidebar ul{padding-left:18px;line-height:1.8;}
+.sidebar li{font-weight:400;}
+.accordion{background:#f06b8a;color:white;cursor:pointer;padding:15px 20px;width:100%;border:none;text-align:left;font-size:18px;font-weight:600;border-radius:8px;margin-top:10px;}
+.accordion:hover{background:#d94c70;}
+.panel{padding:15px 20px;max-height:0;overflow:hidden;background:#ffe5ec;border-radius:0 0 10px 10px;transition:max-height 0.4s ease;}
+.prototype-img{width:300px;display:block;margin:15px auto;border-radius:10px;}
+@media(max-width:900px){.hero{flex-direction:column;text-align:center;}.main-layout{flex-direction:column;}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo-area">
+<img src="https://i.imgur.com/YfocAtA.jpeg" alt="Logo">
+<div class="title-group">
+<h1>The Balanced Bite Pyramid</h1>
+<p>NutriPyramid Innovators</p>
+</div>
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="introduction.html">Introduction</a>
+<a href="prototype.html">Prototype</a>
+<a href="design.html">Conclusion</a>
+</nav>
+</header>
+
+<section class="hero">
+<img src="https://i.imgur.com/rH0EWwF.jpeg" alt="Unhealthy Diet">
+<div class="hero-text">
+<h2>Unhealthy Diet</h2>
+<p>An unhealthy diet occurs when people frequently eat fast food, sugary drinks, and processed snacks while eating very little fruits, vegetables, and nutritious meals.</p>
+<p>These foods are convenient but often contain high levels of sugar, salt, and unhealthy fats. Over time, unhealthy eating habits can lead to low energy, poor concentration in school, and long-term health problems.</p>
+<p>The Balanced Bite Pyramid helps students understand balanced nutrition and encourages healthier food choices using a simple visual guide.</p>
+</div>
+</section>
+
+<div class="main-layout">
+<div class="main-content">
+<div class="content-box">
+<h2>Main Problem</h2>
+<p>Many students and families today are developing unhealthy eating habits. Instead of eating balanced meals, many people choose fast food, sugary drinks, and processed snacks because they are convenient and easily available.</p>
+<h2>Effects of the Problem</h2>
+<ul>
+<li>Low energy</li>
+<li>Difficulty focusing in school</li>
+<li>Health problems later in life</li>
+<li>Weak immune system</li>
+</ul>
+</div>
+
+<button class="accordion">Introduction of the Prototype</button>
+<div class="panel">
+<img src="https://i.imgur.com/tKaAvLy.jpeg" class="prototype-img">
+<p>The Balanced Bite Pyramid helps students understand balanced nutrition through a simple pyramid structure that shows food groups and the recommended portions for a healthy diet.</p>
+</div>
+
+</div>
+
+<div class="sidebar">
+<h3>Main Agenda</h3>
+<ul>
+<li>Raise awareness about unhealthy eating habits</li>
+<li>Promote balanced nutrition</li>
+<li>Provide a visual guide for daily food intake</li>
+<li>Encourage reduction of junk food</li>
+<li>Help students develop healthy habits</li>
+</ul>
+<h3>Key Issues</h3>
+<ul>
+<li>Malnutrition or obesity</li>
+<li>Mental health issues</li>
+<li>Physical health problems</li>
+<li>Eating disorders</li>
+<li>Nutrient deficiencies</li>
+<li>Type 2 diabetes</li>
+<li>Cardiovascular disease</li>
+</ul>
+
+<h3>Did You Know?</h3>
+<ul>
+<li>Water makes up about 60% of the human body.</li>
+<li>Eating fruits and vegetables helps strengthen your immune system.</li>
+<li>Breakfast helps improve concentration in school.</li>
+</ul>
+</div>
+</div>
+
+<script>
+var acc=document.getElementsByClassName("accordion");
+for(var i=0;i<acc.length;i++){
+acc[i].addEventListener("click",function(){
+this.classList.toggle("active");
+var panel=this.nextElementSibling;
+if(panel.style.maxHeight){panel.style.maxHeight=null;}
+else{panel.style.maxHeight=panel.scrollHeight+"px";}
+});
+}
+</script>
+
+<div style="text-align:center; margin:40px 0;">
+<a href="prototype.html" style="
+background:#f06b8a;
+color:white;
+padding:12px 28px;
+border-radius:25px;
+text-decoration:none;
+font-weight:600;
+">
+Next Page →
+</a>
+</div>
+
+<!-- FOOTER -->
+<footer style="background:#f06b8a;color:white;padding:20px 10%;text-align:center;margin-top:40px;">
+  <p style="margin:5px 0;">&copy; 2026 NutriPyramid Innovators</p>
+  <p style="margin:5px 0;">Designed to promote healthy eating habits</p>
+  <p style="margin:5px 0;">
+    <a href="index.html" style="color:white;text-decoration:underline;margin:0 5px;">Home</a> |
+    <a href="prototype.html" style="color:white;text-decoration:underline;margin:0 5px;">Prototype</a> |
+    <a href="design.html" style="color:white;text-decoration:underline;margin:0 5px;">Design Thinking</a>
+  </p>
+</footer>
+
+
+</body>
+</html>
